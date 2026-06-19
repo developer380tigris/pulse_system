@@ -1,0 +1,40 @@
+{
+    "version": "1.0.0",
+    "createdAt": "2026-06-19T11:53:09.258Z",
+    "archive": {
+        "file": "base_cstrike.zip",
+        "size": 307714447,
+        "sha256": "96ca187532cc26e4a72273f9c0d3ac500641689df772cf2295a8e395cb23ba26"
+    },
+    "chunkSize": 83886080,
+    "chunks": [
+        {
+            "id": 0,
+            "file": "chunk_00000.bin",
+            "url": "https://cs16adrenalin.com/storage/downloads/chunks/chunk_00000.bin",
+            "size": 83886080,
+            "sha256": "60664a08ae01d66e6fd467c873692836d9693ccaa5858da255ce49d6bb26a6b2"
+        },
+        {
+            "id": 1,
+            "file": "chunk_00001.bin",
+            "url": "https://cs16adrenalin.com/storage/downloads/chunks/chunk_00001.bin",
+            "size": 83886080,
+            "sha256": "71b8478e1b4f2957554644fe1331914d51347bda6ab251daf96ae1513ccad1e4"
+        },
+        {
+            "id": 2,
+            "file": "chunk_00002.bin",
+            "url": "https://cs16adrenalin.com/storage/downloads/chunks/chunk_00002.bin",
+            "size": 83886080,
+            "sha256": "8bdcb9d23a78f4a97b6b783b56207750e1635351dc0958ae1585cad04d0729e1"
+        },
+        {
+            "id": 3,
+            "file": "chunk_00003.bin",
+            "url": "https://cs16adrenalin.com/storage/downloads/chunks/chunk_00003.bin",
+            "size": 56056207,
+            "sha256": "3715db8f2eb983282323bc177930af7ed0772d99ec21ca933d9f524623f8b52a"
+        }
+    ]
+}

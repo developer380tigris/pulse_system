@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "name": "base_cstrike",
+  "title": "Базовая чистая сборка CS 1.6",
+  "archive": {
+    "fileName": "base_cstrike.zip",
+    "url": "./base_cstrike.zip",
+    "sha256": "PASTE_SHA256_HERE",
+    "size": 0
+  },
+  "extract": {
+    "targetDir": "Base",
+    "cleanBeforeExtract": true,
+    "expectedRootFolders": [
+      "cstrike"
+    ]
+  },
+  "requirements": {
+    "minAppVersion": "1.0.0",
+    "platform": "win32"
+  },
+  "createdAt": "2026-06-19",
+  "changelog": [
+    "Добавлена базовая чистая сборка Counter-Strike 1.6"
+  ]
+}
